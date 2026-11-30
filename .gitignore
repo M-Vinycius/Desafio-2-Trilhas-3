@@ -1,0 +1,13 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+private/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
