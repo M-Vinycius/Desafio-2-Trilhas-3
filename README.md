@@ -106,7 +106,7 @@ Nesta análise, comparamos a média das notas finais dos estudantes dos turnos d
 
 **Análise:** A comparação das médias permite verificar qual turno apresentou o maior desempenho médio. Essa informação ajuda a identificar possíveis diferenças entre os grupos, sem necessariamente indicar que o turno seja responsável por essas diferenças.
 
-### 6.1.2 Mediana das notas finais por bairro
+### 6.1.2 Mediana das notas finais por turno
 
 O gráfico apresenta uma comparação das medianas das notas finais entre os estudantes dos turnos da manhã e da noite.
 
