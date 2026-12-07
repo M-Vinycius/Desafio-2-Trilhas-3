@@ -197,3 +197,16 @@ Como possibilidades de aprofundamento, sugerimos:
 - Explorar modelos preditivos, caso existam dados suficientes e adequados.
 - Ampliar a base de dados para acompanhar o desempenho dos estudantes ao longo do tempo.
 
+
+## 9. Tecnologias e Ferramentas Utilizadas
+
+Para desenvolver este projeto, foram utilizadas as seguintes ferramentas:
+
+- **Python:** linguagem utilizada para análise e manipulação dos dados.
+- **Pandas:** organização, tratamento e exploração da base de dados.
+- **Matplotlib:** criação das visualizações gráficas.
+- **Jupyter Notebook:** ambiente utilizado para executar e documentar as análises.
+- **GitHub:** armazenamento, versionamento e compartilhamento do projeto.
+
+O código, os dados utilizados e os resultados gráficos estão organizados neste repositório, permitindo a consulta e a reprodução das etapas da análise.
+
