@@ -50,6 +50,7 @@ Para orientar a análise dos dados, foram definidas perguntas que buscam compree
 
 As perguntas foram utilizadas como direcionamento para a análise exploratória, permitindo organizar os gráficos, comparar informações e identificar padrões presentes na base de dados.
 
+## 5. Análise Exploratória – Conhecendo os Dados
 
 ### 5.1 Distribuição dos alunos por bairro
 
@@ -67,7 +68,6 @@ O gráfico seguinte apresenta a quantidade de estudantes matriculados nos turnos
 
 **Análise:** Os dados mostram que o turno da manhã possui uma quantidade maior de alunos em comparação ao turno da noite. Essa diferença permite identificar como os estudantes estão distribuídos entre os horários de funcionamento do cursinho.
 
-
 ### 5.3 Distribuição das notas finais
 
 O gráfico apresenta a distribuição das notas finais dos estudantes, permitindo observar como os resultados estão concentrados e a variação do desempenho acadêmico na turma.
@@ -76,13 +76,13 @@ O gráfico apresenta a distribuição das notas finais dos estudantes, permitind
 
 **Análise:** A distribuição das notas permite identificar os intervalos de desempenho mais frequentes e observar se os resultados estão concentrados em determinadas faixas.
 
-### 5.4 Média das notas finais por turno
+### 5.4 Distribuição das horas de estudo
 
-Nesta análise, comparamos a média das notas finais dos estudantes dos turnos da manhã e da noite.
+Este gráfico apresenta a distribuição das horas semanais dedicadas aos estudos pelos alunos do cursinho.
 
-![Média das notas finais por turno](graficos/distribuicao_medias_notas_finais_por_turno.png)
+![Distribuição das horas de estudo](graficos/horas_estudo_finais.png)
 
-**Análise:** A comparação das médias permite verificar qual turno apresentou o maior desempenho médio. Essa informação ajuda a identificar possíveis diferenças entre os grupos, sem necessariamente indicar que o turno seja responsável por essas diferenças.
+**Análise:** A visualização permite compreender como está distribuído o tempo de dedicação aos estudos entre os estudantes, identificando os períodos de estudo mais frequentes.
 
 ### 5.5 Mediana das notas finais
 
@@ -91,25 +91,6 @@ A mediana representa o valor central de um conjunto de notas organizadas em orde
 ![Mediana das notas finais](graficos/mediana_notas_finais.png)
 
 **Análise:** A mediana complementa a análise da média, oferecendo outra perspectiva sobre o desempenho dos estudantes e permitindo compreender melhor a distribuição das notas.
-
-
-### 5.6 Distribuição das horas de estudo
-
-Este gráfico apresenta a distribuição das horas semanais dedicadas aos estudos pelos alunos do cursinho.
-
-![Distribuição das horas de estudo](graficos/horas_estudo_finais.png)
-
-**Análise:** A visualização permite compreender como está distribuído o tempo de dedicação aos estudos entre os estudantes, identificando os períodos de estudo mais frequentes.
-
-### 5.7 Relação entre horas de estudo e notas finais
-
-Nesta etapa, buscamos investigar se existe uma associação entre o tempo dedicado aos estudos e o desempenho acadêmico dos alunos.
-
-![Relação entre horas de estudo e notas](graficos/horas_estudo_notas.png)
-
-**Análise:** O gráfico permite observar o comportamento das notas finais em relação às horas de estudo semanais. Essa comparação ajuda a identificar possíveis tendências entre dedicação aos estudos e desempenho acadêmico.
-
-### 5.8 Relação entre horas de estudo, notas finais e turno
 
 
 ### 5.9 Mediana das notas finais por bairro
@@ -128,7 +109,18 @@ Nesta análise, observamos a relação entre as horas de estudo e as notas finai
 **Análise:** A comparação permite observar se o comportamento da relação entre horas de estudo e notas apresenta diferenças entre os turnos da manhã e da noite.
 
 
-### 5.10 Mediana das notas finais por turno
+## 6. Análises Orientadas pelas Perguntas da Investigação
+
+### 6.1 Comparação do desempenho acadêmico por turno
+### 6.1.1 Média das notas finais por turno
+
+Nesta análise, comparamos a média das notas finais dos estudantes dos turnos da manhã e da noite.
+
+![Média das notas finais por turno](graficos/distribuicao_medias_notas_finais_por_turno.png)
+
+**Análise:** A comparação das médias permite verificar qual turno apresentou o maior desempenho médio. Essa informação ajuda a identificar possíveis diferenças entre os grupos, sem necessariamente indicar que o turno seja responsável por essas diferenças.
+
+### 6.1.2 Mediana das notas finais por bairro
 
 O gráfico apresenta uma comparação das medianas das notas finais entre os estudantes dos turnos da manhã e da noite.
 
@@ -136,8 +128,18 @@ O gráfico apresenta uma comparação das medianas das notas finais entre os est
 
 **Análise:** Essa comparação permite verificar possíveis diferenças no desempenho central dos estudantes de cada turno, complementando a análise realizada anteriormente com as médias.
 
+### 6.2 Relação entre horas de estudo e desempenho acadêmico
 
-### 5.11 Participação em simulados e desempenho acadêmico
+### 6.2.1 Relação entre horas de estudo e notas finais
+
+Nesta etapa, buscamos investigar se existe uma associação entre o tempo dedicado aos estudos e o desempenho acadêmico dos alunos.
+
+![Relação entre horas de estudo e notas](graficos/horas_estudo_notas.png)
+
+**Análise:** O gráfico permite observar o comportamento das notas finais em relação às horas de estudo semanais. Essa comparação ajuda a identificar possíveis tendências entre dedicação aos estudos e desempenho acadêmico.
+
+
+### 6.3 Participação em simulados e desempenho acadêmico
 
 Nesta análise, buscamos investigar se os alunos que participaram de simulados apresentam resultados diferentes daqueles que não realizaram essas atividades.
 
@@ -146,7 +148,7 @@ Nesta análise, buscamos investigar se os alunos que participaram de simulados a
 **Análise:** O gráfico permite comparar o desempenho acadêmico dos estudantes de acordo com a participação em simulados. Essa investigação ajuda a identificar possíveis diferenças nas notas entre os dois grupos e compreender melhor a relação entre essa prática e os resultados acadêmicos.
 
 
-## 6. Principais Resultados
+## 7. Principais Resultados
 
 A análise exploratória permitiu identificar características importantes sobre o perfil dos estudantes e seu desempenho acadêmico.
 
@@ -162,7 +164,7 @@ Entre os principais resultados encontrados, destacam-se:
 Os resultados ajudam a compreender melhor o desempenho dos estudantes e permitem levantar questões importantes sobre os hábitos de estudo e o processo de aprendizagem.
 
 
-## 7. Conclusões e Recomendações
+## 8. Conclusões e Recomendações
 
 A análise dos dados permitiu conhecer melhor o perfil dos estudantes do cursinho e observar diferentes aspectos relacionados ao desempenho acadêmico.
 
@@ -181,7 +183,7 @@ Com base nessa análise, recomendamos:
 É importante destacar que as relações observadas nos dados não comprovam, por si só, relações de causa e efeito. Outros fatores também podem influenciar o desempenho dos estudantes.
 
 
-## 8. Limitações da Análise e Trabalhos Futuros
+## 9. Limitações da Análise e Trabalhos Futuros
 
 Apesar dos resultados obtidos, é importante considerar algumas limitações do estudo.
 
@@ -198,7 +200,7 @@ Como possibilidades de aprofundamento, sugerimos:
 - Ampliar a base de dados para acompanhar o desempenho dos estudantes ao longo do tempo.
 
 
-## 9. Tecnologias e Ferramentas Utilizadas
+## 10. Tecnologias e Ferramentas Utilizadas
 
 Para desenvolver este projeto, foram utilizadas as seguintes ferramentas:
 
