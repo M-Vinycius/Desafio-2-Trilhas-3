@@ -144,3 +144,19 @@ Nesta análise, buscamos investigar se os alunos que participaram de simulados a
 ![Comparação das notas entre alunos que fizeram e não fizeram simulados](graficos/simulados_notas.png)
 
 **Análise:** O gráfico permite comparar o desempenho acadêmico dos estudantes de acordo com a participação em simulados. Essa investigação ajuda a identificar possíveis diferenças nas notas entre os dois grupos e compreender melhor a relação entre essa prática e os resultados acadêmicos.
+
+
+## 6. Principais Resultados
+
+A análise exploratória permitiu identificar características importantes sobre o perfil dos estudantes e seu desempenho acadêmico.
+
+Entre os principais resultados encontrados, destacam-se:
+
+- A base analisada reúne 330 estudantes do cursinho.
+- A média geral das notas finais foi de 56,70 pontos.
+- A mediana das notas finais foi de 56,40 pontos.
+- Os estudantes dedicam, em média, 9,24 horas por semana aos estudos.
+- Foram analisadas as diferenças de desempenho entre os turnos da manhã e da noite.
+- Também foi investigada a relação entre as horas de estudo, as notas finais e a participação em simulados.
+
+Os resultados ajudam a compreender melhor o desempenho dos estudantes e permitem levantar questões importantes sobre os hábitos de estudo e o processo de aprendizagem.
