@@ -30,3 +30,22 @@ A base utilizada contém informações de **330 alunos** do cursinho, organizada
 | nota_final | Nota final obtida pelo aluno |
 
 Os dados passaram por uma etapa de tratamento e organização antes da realização da análise exploratória, permitindo trabalhar com uma base preparada para as investigações propostas.
+
+
+## 4. Perguntas da Investigação
+
+Para orientar a análise dos dados, foram definidas perguntas que buscam compreender melhor o perfil dos estudantes e identificar possíveis relações entre seus hábitos de estudo e o desempenho acadêmico.
+
+### Pergunta 1: Como estão distribuídos os alunos do cursinho em relação aos bairros, turnos e notas finais?
+
+**Importância:** Conhecer o perfil dos estudantes permite compreender como os alunos estão distribuídos e observar possíveis diferenças entre os grupos. Essas informações ajudam a contextualizar os resultados da análise.
+
+### Pergunta 2: Existe uma relação entre a quantidade de horas dedicadas aos estudos e as notas finais dos alunos?
+
+**Importância:** Essa pergunta busca investigar se os estudantes que dedicam mais horas aos estudos apresentam, de maneira geral, notas finais diferentes daqueles que estudam menos. A análise também permite observar essa relação considerando os turnos da manhã e da noite.
+
+### Pergunta 3: Os alunos que realizaram simulados apresentam resultados diferentes daqueles que não participaram dessas atividades?
+
+**Importância:** Os simulados são uma ferramenta utilizada para acompanhar a preparação dos estudantes. Comparar as notas dos dois grupos permite investigar se existe uma diferença no desempenho acadêmico entre os participantes e não participantes.
+
+As perguntas foram utilizadas como direcionamento para a análise exploratória, permitindo organizar os gráficos, comparar informações e identificar padrões presentes na base de dados.
