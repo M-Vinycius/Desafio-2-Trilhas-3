@@ -6,7 +6,7 @@
 
 Este projeto tem como objetivo realizar uma análise exploratória de dados relacionados ao desempenho acadêmico de alunos de um cursinho preparatório.
 
-A proposta é investigar possíveis relações entre os hábitos de estudo, a frequência às aulas, a participação em simulados e as notas finais dos estudantes.
+A proposta é investigar possíveis relações entre os hábitos de estudo, a participação em simulados e as notas finais dos estudantes.
 
 Por meio da linguagem Python e de ferramentas de análise de dados, buscamos transformar informações em resultados que permitam compreender melhor o desempenho dos alunos e identificar fatores que podem estar associados ao processo de aprendizagem.
 
@@ -17,6 +17,8 @@ O principal objetivo é compreender quais características e comportamentos dos 
 A análise procura identificar padrões nos dados, comparar grupos de alunos e observar como fatores como dedicação aos estudos, turno de frequência e participação em simulados se relacionam com as notas finais.
 
 ## 3. Conhecendo a Base de Dados
+
+A base utilizada é **fictícia**, criada para fins de estudo. Escolhemos o contexto de um cursinho porque permite investigar como hábitos de estudo e participação em simulados se relacionam com o desempenho. Por serem dados fictícios, os resultados não representam alunos reais.
 
 A base utilizada contém informações de **330 alunos** do cursinho, organizadas em oito variáveis:
 
@@ -31,7 +33,20 @@ A base utilizada contém informações de **330 alunos** do cursinho, organizada
 | fez_simulados | Indica se o aluno realizou simulados |
 | nota_final | Nota final obtida pelo aluno |
 
-Os dados passaram por uma etapa de tratamento e organização antes da realização da análise exploratória, permitindo trabalhar com uma base preparada para as investigações propostas.
+### 3.1 Preparação dos dados
+
+A base original possui **368 registros**. Durante a investigação, encontramos valores ausentes, registros duplicados, idades inválidas e diferentes formas de escrita.
+
+| Problema encontrado | Tratamento realizado |
+|---|---|
+| 22 valores ausentes em horas de estudo | Registros removidos |
+| 6 valores ausentes em nota final | Registros removidos |
+| 8 registros duplicados | Cópias removidas |
+| 2 idades inválidas (180 e 200 anos) | Registros removidos |
+| Respostas "Sim", "S", "Não" e "N" em simulados | Convertidas para True e False |
+| Turnos escritos como "Manhã", "manha", "Noite" e "NOITE" | Padronizados como "manhã" e "noite" |
+
+Ao final, foram removidos 38 registros, restando **330 alunos** para a análise. O arquivo original foi preservado, e a base tratada foi salva separadamente.
 
 
 ## 4. Perguntas da Investigação
@@ -142,6 +157,22 @@ Nesta análise, buscamos investigar se os alunos que participaram de simulados a
 
 **Análise:** O gráfico permite comparar o desempenho acadêmico dos estudantes de acordo com a participação em simulados. Essa investigação ajuda a identificar possíveis diferenças nas notas entre os dois grupos e compreender melhor a relação entre essa prática e os resultados acadêmicos.
 
+### 6.4 Teste de hipótese: simulados e notas finais
+
+Nesta análise, verificamos se a diferença entre as notas médias dos alunos que fizeram e não fizeram simulados é estatisticamente significativa. Para isso, utilizamos o teste t de Welch, com nível de significância de 5%.
+
+- **Hipótese nula (H0):** as médias das notas finais dos dois grupos são iguais.
+- **Hipótese alternativa (H1):** as médias das notas finais dos dois grupos são diferentes.
+
+| Grupo | Alunos | Média das notas |
+|---|---|---|
+| Fez simulados | 166 | 59,39 |
+| Não fez simulados | 164 | 53,98 |
+
+**Resultado:** a diferença entre as médias foi de 5,40 pontos, com valor-p de aproximadamente 0,000015.
+
+**Análise:** Como o valor-p é menor que 0,05, rejeitamos a hipótese nula. Há evidência de que as notas médias dos dois grupos são diferentes, com resultado maior entre os alunos que fizeram simulados. No entanto, isso não comprova que os simulados sejam a causa da diferença, pois outros fatores também podem influenciar o desempenho.
+
 
 ## 7. Principais Resultados
 
@@ -149,12 +180,13 @@ A análise exploratória permitiu identificar características importantes sobre
 
 Entre os principais resultados encontrados, destacam-se:
 
-- A base analisada reúne 330 estudantes do cursinho.
-- A média geral das notas finais foi de 56,70 pontos.
-- A mediana das notas finais foi de 56,40 pontos.
+- A base analisada reúne 330 estudantes, sendo 177 da manhã e 153 da noite.
+- Vinhais é o bairro com mais alunos (58).
+- A média geral das notas finais foi de 56,70 pontos, e a mediana, de 56,40.
+- As médias por turno foram muito próximas: 56,77 pela manhã e 56,62 à noite.
 - Os estudantes dedicam, em média, 9,24 horas por semana aos estudos.
-- Foram analisadas as diferenças de desempenho entre os turnos da manhã e da noite.
-- Também foi investigada a relação entre as horas de estudo, as notas finais e a participação em simulados.
+- Horas de estudo e notas finais têm correlação positiva moderada (r = 0,51).
+- Alunos que fizeram simulados tiveram média 5,40 pontos maior (valor-p ≈ 0,000015).
 
 Os resultados ajudam a compreender melhor o desempenho dos estudantes e permitem levantar questões importantes sobre os hábitos de estudo e o processo de aprendizagem.
 
@@ -172,7 +204,7 @@ Com base nessa análise, recomendamos:
 - Incentivar a criação de uma rotina de estudos.
 - Acompanhar o desempenho dos estudantes ao longo do curso.
 - Estimular a participação em simulados como forma de prática e preparação.
-- Observar possíveis diferenças entre os turnos para identificar necessidades específicas.
+- Acompanhar os dois turnos, que tiveram médias muito próximas.
 - Utilizar os dados como apoio para futuras decisões pedagógicas.
 
 É importante destacar que as relações observadas nos dados não comprovam, por si só, relações de causa e efeito. Outros fatores também podem influenciar o desempenho dos estudantes.
@@ -190,7 +222,6 @@ Apesar dos resultados obtidos, é importante considerar algumas limitações do 
 Como possibilidades de aprofundamento, sugerimos:
 
 - Investigar a relação entre frequência às aulas e desempenho acadêmico.
-- Aplicar testes estatísticos para avaliar diferenças entre grupos.
 - Explorar modelos preditivos, caso existam dados suficientes e adequados.
 - Ampliar a base de dados para acompanhar o desempenho dos estudantes ao longo do tempo.
 
@@ -204,6 +235,7 @@ Para desenvolver este projeto, foram utilizadas as seguintes ferramentas:
 - **Matplotlib:** criação das visualizações gráficas.
 - **Jupyter Notebook:** ambiente utilizado para executar e documentar as análises.
 - **GitHub:** armazenamento, versionamento e compartilhamento do projeto.
+- **SciPy:** realização do teste de hipótese.
 
 O código, os dados utilizados e os resultados gráficos estão organizados neste repositório, permitindo a consulta e a reprodução das etapas da análise.
 
