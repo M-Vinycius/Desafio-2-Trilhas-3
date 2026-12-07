@@ -66,3 +66,29 @@ O gráfico seguinte apresenta a quantidade de estudantes matriculados nos turnos
 ![Distribuição de alunos por turno](graficos/distribuicao_turnos.png)
 
 **Análise:** Os dados mostram que o turno da manhã possui uma quantidade maior de alunos em comparação ao turno da noite. Essa diferença permite identificar como os estudantes estão distribuídos entre os horários de funcionamento do cursinho.
+
+
+### 5.3 Distribuição das notas finais
+
+O gráfico apresenta a distribuição das notas finais dos estudantes, permitindo observar como os resultados estão concentrados e a variação do desempenho acadêmico na turma.
+
+![Distribuição das notas finais](graficos/distribuicao_notas.png)
+
+**Análise:** A distribuição das notas permite identificar os intervalos de desempenho mais frequentes e observar se os resultados estão concentrados em determinadas faixas.
+
+### 5.4 Média das notas finais por turno
+
+Nesta análise, comparamos a média das notas finais dos estudantes dos turnos da manhã e da noite.
+
+![Média das notas finais por turno](graficos/distribuicao_medias_notas_finais_por_turno.png)
+
+**Análise:** A comparação das médias permite verificar qual turno apresentou o maior desempenho médio. Essa informação ajuda a identificar possíveis diferenças entre os grupos, sem necessariamente indicar que o turno seja responsável por essas diferenças.
+
+### 5.5 Mediana das notas finais
+
+A mediana representa o valor central de um conjunto de notas organizadas em ordem crescente. Diferentemente da média, ela sofre menos influência de valores muito altos ou muito baixos.
+
+![Mediana das notas finais](graficos/mediana_notas_finais.png)
+
+**Análise:** A mediana complementa a análise da média, oferecendo outra perspectiva sobre o desempenho dos estudantes e permitindo compreender melhor a distribuição das notas.
+
