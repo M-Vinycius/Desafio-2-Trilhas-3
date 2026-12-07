@@ -160,3 +160,22 @@ Entre os principais resultados encontrados, destacam-se:
 - Também foi investigada a relação entre as horas de estudo, as notas finais e a participação em simulados.
 
 Os resultados ajudam a compreender melhor o desempenho dos estudantes e permitem levantar questões importantes sobre os hábitos de estudo e o processo de aprendizagem.
+
+
+## 7. Conclusões e Recomendações
+
+A análise dos dados permitiu conhecer melhor o perfil dos estudantes do cursinho e observar diferentes aspectos relacionados ao desempenho acadêmico.
+
+Os resultados mostram que os 330 alunos analisados apresentam uma média de nota final de 56,70 pontos e dedicam, em média, 9,24 horas semanais aos estudos.
+
+A investigação também considerou fatores como turno, bairro, quantidade de horas de estudo e participação em simulados, permitindo explorar possíveis relações entre esses aspectos e o desempenho dos estudantes.
+
+Com base nessa análise, recomendamos:
+
+- Incentivar a criação de uma rotina de estudos.
+- Acompanhar o desempenho dos estudantes ao longo do curso.
+- Estimular a participação em simulados como forma de prática e preparação.
+- Observar possíveis diferenças entre os turnos para identificar necessidades específicas.
+- Utilizar os dados como apoio para futuras decisões pedagógicas.
+
+É importante destacar que as relações observadas nos dados não comprovam, por si só, relações de causa e efeito. Outros fatores também podem influenciar o desempenho dos estudantes.
