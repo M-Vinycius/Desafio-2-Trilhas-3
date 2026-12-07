@@ -1,5 +1,7 @@
 # 📊 Análise de Desempenho Acadêmico – Cursinho
 
+## Alunos: Marcos e Wanderson
+
 ## 1. Apresentação do Projeto
 
 Este projeto tem como objetivo realizar uma análise exploratória de dados relacionados ao desempenho acadêmico de alunos de um cursinho preparatório.
@@ -93,7 +95,7 @@ A mediana representa o valor central de um conjunto de notas organizadas em orde
 **Análise:** A mediana complementa a análise da média, oferecendo outra perspectiva sobre o desempenho dos estudantes e permitindo compreender melhor a distribuição das notas.
 
 
-### 5.9 Mediana das notas finais por bairro
+### 5.5 Mediana das notas finais por bairro
 
 Esta análise compara a mediana das notas finais dos estudantes de diferentes bairros.
 
