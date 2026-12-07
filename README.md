@@ -102,12 +102,6 @@ Esta análise compara a mediana das notas finais dos estudantes de diferentes ba
 **Análise:** A comparação permite observar possíveis diferenças no desempenho acadêmico entre os estudantes de diferentes localidades.
 
 
-Nesta análise, observamos a relação entre as horas de estudo e as notas finais, considerando também a divisão dos estudantes por turno.
-
-![Relação entre horas de estudo, notas e turno](graficos/relacao_horas_e_notas_finais_turno.png)
-
-**Análise:** A comparação permite observar se o comportamento da relação entre horas de estudo e notas apresenta diferenças entre os turnos da manhã e da noite.
-
 
 ## 6. Análises Orientadas pelas Perguntas da Investigação
 
@@ -137,6 +131,15 @@ Nesta etapa, buscamos investigar se existe uma associação entre o tempo dedica
 ![Relação entre horas de estudo e notas](graficos/horas_estudo_notas.png)
 
 **Análise:** O gráfico permite observar o comportamento das notas finais em relação às horas de estudo semanais. Essa comparação ajuda a identificar possíveis tendências entre dedicação aos estudos e desempenho acadêmico.
+
+### 6.2.2 Relação entre horas de estudo, notas finais e turno
+
+Nesta análise, observamos a relação entre as horas de estudo e as notas finais, considerando também a divisão dos estudantes por turno.
+
+![Relação entre horas de estudo, notas e turno](graficos/relacao_horas_e_notas_finais_turno.png)
+
+**Análise:** A comparação permite observar se o comportamento da relação entre horas de estudo e notas apresenta diferenças entre os turnos da manhã e da noite.
+
 
 
 ### 6.3 Participação em simulados e desempenho acadêmico
