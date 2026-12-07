@@ -92,3 +92,27 @@ A mediana representa o valor central de um conjunto de notas organizadas em orde
 
 **Análise:** A mediana complementa a análise da média, oferecendo outra perspectiva sobre o desempenho dos estudantes e permitindo compreender melhor a distribuição das notas.
 
+
+### 5.6 Distribuição das horas de estudo
+
+Este gráfico apresenta a distribuição das horas semanais dedicadas aos estudos pelos alunos do cursinho.
+
+![Distribuição das horas de estudo](graficos/horas_estudo_finais.png)
+
+**Análise:** A visualização permite compreender como está distribuído o tempo de dedicação aos estudos entre os estudantes, identificando os períodos de estudo mais frequentes.
+
+### 5.7 Relação entre horas de estudo e notas finais
+
+Nesta etapa, buscamos investigar se existe uma associação entre o tempo dedicado aos estudos e o desempenho acadêmico dos alunos.
+
+![Relação entre horas de estudo e notas](graficos/horas_estudo_notas.png)
+
+**Análise:** O gráfico permite observar o comportamento das notas finais em relação às horas de estudo semanais. Essa comparação ajuda a identificar possíveis tendências entre dedicação aos estudos e desempenho acadêmico.
+
+### 5.8 Relação entre horas de estudo, notas finais e turno
+
+Nesta análise, observamos a relação entre as horas de estudo e as notas finais, considerando também a divisão dos estudantes por turno.
+
+![Relação entre horas de estudo, notas e turno](graficos/relacao_horas_e_notas_finais_turno.png)
+
+**Análise:** A comparação permite observar se o comportamento da relação entre horas de estudo e notas apresenta diferenças entre os turnos da manhã e da noite.
