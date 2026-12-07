@@ -1,6 +1,6 @@
 # 📊 Análise de Desempenho Acadêmico – Cursinho
 
-## Alunos: Marcos e Wanderson
+## Alunos: Marcos Vinycius Santos Cunhas e Wanderson Eduardo Pacheco
 
 ## 1. Apresentação do Projeto
 
