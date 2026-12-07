@@ -86,15 +86,6 @@ Este gráfico apresenta a distribuição das horas semanais dedicadas aos estudo
 
 **Análise:** A visualização permite compreender como está distribuído o tempo de dedicação aos estudos entre os estudantes, identificando os períodos de estudo mais frequentes.
 
-### 5.5 Mediana das notas finais
-
-A mediana representa o valor central de um conjunto de notas organizadas em ordem crescente. Diferentemente da média, ela sofre menos influência de valores muito altos ou muito baixos.
-
-![Mediana das notas finais](graficos/mediana_notas_finais.png)
-
-**Análise:** A mediana complementa a análise da média, oferecendo outra perspectiva sobre o desempenho dos estudantes e permitindo compreender melhor a distribuição das notas.
-
-
 ### 5.5 Mediana das notas finais por bairro
 
 Esta análise compara a mediana das notas finais dos estudantes de diferentes bairros.
@@ -102,7 +93,6 @@ Esta análise compara a mediana das notas finais dos estudantes de diferentes ba
 ![Mediana das notas por bairro](graficos/mediana_notas_finais_por_bairros.png)
 
 **Análise:** A comparação permite observar possíveis diferenças no desempenho acadêmico entre os estudantes de diferentes localidades.
-
 
 
 ## 6. Análises Orientadas pelas Perguntas da Investigação
