@@ -179,3 +179,21 @@ Com base nessa análise, recomendamos:
 - Utilizar os dados como apoio para futuras decisões pedagógicas.
 
 É importante destacar que as relações observadas nos dados não comprovam, por si só, relações de causa e efeito. Outros fatores também podem influenciar o desempenho dos estudantes.
+
+
+## 8. Limitações da Análise e Trabalhos Futuros
+
+Apesar dos resultados obtidos, é importante considerar algumas limitações do estudo.
+
+- A análise considera os dados disponíveis na base utilizada, não representando necessariamente todos os estudantes de outros cursinhos ou instituições.
+- Os resultados representam um recorte dos estudantes analisados e não permitem, isoladamente, estabelecer relações de causa e efeito.
+- A correlação de Pearson permite avaliar a associação linear entre duas variáveis, mas não comprova que uma variável seja responsável pela alteração da outra.
+- As comparações entre grupos devem considerar também o tamanho de cada grupo e a variabilidade dos resultados.
+
+Como possibilidades de aprofundamento, sugerimos:
+
+- Investigar a relação entre frequência às aulas e desempenho acadêmico.
+- Aplicar testes estatísticos para avaliar diferenças entre grupos.
+- Explorar modelos preditivos, caso existam dados suficientes e adequados.
+- Ampliar a base de dados para acompanhar o desempenho dos estudantes ao longo do tempo.
+
