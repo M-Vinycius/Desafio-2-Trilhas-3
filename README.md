@@ -135,3 +135,12 @@ O gráfico apresenta uma comparação das medianas das notas finais entre os est
 ![Mediana das notas por turno](graficos/mediana_notas_finais_por_turno.png)
 
 **Análise:** Essa comparação permite verificar possíveis diferenças no desempenho central dos estudantes de cada turno, complementando a análise realizada anteriormente com as médias.
+
+
+### 5.11 Participação em simulados e desempenho acadêmico
+
+Nesta análise, buscamos investigar se os alunos que participaram de simulados apresentam resultados diferentes daqueles que não realizaram essas atividades.
+
+![Comparação das notas entre alunos que fizeram e não fizeram simulados](graficos/simulados_notas.png)
+
+**Análise:** O gráfico permite comparar o desempenho acadêmico dos estudantes de acordo com a participação em simulados. Essa investigação ajuda a identificar possíveis diferenças nas notas entre os dois grupos e compreender melhor a relação entre essa prática e os resultados acadêmicos.
