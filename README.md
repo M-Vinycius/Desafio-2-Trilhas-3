@@ -111,6 +111,16 @@ Nesta etapa, buscamos investigar se existe uma associação entre o tempo dedica
 
 ### 5.8 Relação entre horas de estudo, notas finais e turno
 
+
+### 5.9 Mediana das notas finais por bairro
+
+Esta análise compara a mediana das notas finais dos estudantes de diferentes bairros.
+
+![Mediana das notas por bairro](graficos/mediana_notas_finais_por_bairros.png)
+
+**Análise:** A comparação permite observar possíveis diferenças no desempenho acadêmico entre os estudantes de diferentes localidades.
+
+
 Nesta análise, observamos a relação entre as horas de estudo e as notas finais, considerando também a divisão dos estudantes por turno.
 
 ![Relação entre horas de estudo, notas e turno](graficos/relacao_horas_e_notas_finais_turno.png)
