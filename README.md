@@ -207,3 +207,8 @@ Para desenvolver este projeto, foram utilizadas as seguintes ferramentas:
 
 O código, os dados utilizados e os resultados gráficos estão organizados neste repositório, permitindo a consulta e a reprodução das etapas da análise.
 
+## Considerações Finais
+
+Este projeto proporcionou a aplicação prática de conceitos de Ciência de Dados, desde a preparação e exploração dos dados até a interpretação dos resultados.
+
+A experiência permitiu desenvolver habilidades de análise, visualização, interpretação e comunicação de dados, demonstrando como informações podem apoiar a compreensão de problemas reais.
