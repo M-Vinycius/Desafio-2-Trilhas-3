@@ -86,7 +86,7 @@ Este gráfico apresenta a distribuição das horas semanais dedicadas aos estudo
 
 **Análise:** A visualização permite compreender como está distribuído o tempo de dedicação aos estudos entre os estudantes, identificando os períodos de estudo mais frequentes.
 
-### 5.5 Mediana das notas finais por bairro
+### 5.5 Mediana das notas por bairro
 
 Esta análise compara a mediana das notas finais dos estudantes de diferentes bairros.
 
