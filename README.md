@@ -80,7 +80,7 @@ O gráfico apresenta a distribuição das notas finais dos estudantes, permitind
 
 Nesta análise, comparamos a média das notas finais dos estudantes dos turnos da manhã e da noite.
 
-![Média das notas finais por turno](graficos/distribuicao_medias_notas_finais_por_turmo.png)
+![Média das notas finais por turno](graficos/distribuicao_medias_notas_finais_por_turno.png)
 
 **Análise:** A comparação das médias permite verificar qual turno apresentou o maior desempenho médio. Essa informação ajuda a identificar possíveis diferenças entre os grupos, sem necessariamente indicar que o turno seja responsável por essas diferenças.
 
@@ -88,7 +88,7 @@ Nesta análise, comparamos a média das notas finais dos estudantes dos turnos d
 
 A mediana representa o valor central de um conjunto de notas organizadas em ordem crescente. Diferentemente da média, ela sofre menos influência de valores muito altos ou muito baixos.
 
-![Mediana das notas finais](graficos/mediana_motas_finais.png)
+![Mediana das notas finais](graficos/mediana_notas_finais.png)
 
 **Análise:** A mediana complementa a análise da média, oferecendo outra perspectiva sobre o desempenho dos estudantes e permitindo compreender melhor a distribuição das notas.
 
@@ -116,7 +116,7 @@ Nesta etapa, buscamos investigar se existe uma associação entre o tempo dedica
 
 Esta análise compara a mediana das notas finais dos estudantes de diferentes bairros.
 
-![Mediana das notas por bairro](graficos/mediana_motas_finais_por_bairros.png)
+![Mediana das notas por bairro](graficos/mediana_notas_finais_por_bairros.png)
 
 **Análise:** A comparação permite observar possíveis diferenças no desempenho acadêmico entre os estudantes de diferentes localidades.
 
@@ -141,7 +141,7 @@ O gráfico apresenta uma comparação das medianas das notas finais entre os est
 
 Nesta análise, buscamos investigar se os alunos que participaram de simulados apresentam resultados diferentes daqueles que não realizaram essas atividades.
 
-![Comparação das notas entre alunos que fizeram e não fizeram simulados](graficos/simulados_notas.png.png)
+![Comparação das notas entre alunos que fizeram e não fizeram simulados](graficos/simulados_notas.png)
 
 **Análise:** O gráfico permite comparar o desempenho acadêmico dos estudantes de acordo com a participação em simulados. Essa investigação ajuda a identificar possíveis diferenças nas notas entre os dois grupos e compreender melhor a relação entre essa prática e os resultados acadêmicos.
 
