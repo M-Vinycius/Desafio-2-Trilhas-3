@@ -126,3 +126,12 @@ Nesta análise, observamos a relação entre as horas de estudo e as notas finai
 ![Relação entre horas de estudo, notas e turno](graficos/relacao_horas_e_notas_finais_turno.png)
 
 **Análise:** A comparação permite observar se o comportamento da relação entre horas de estudo e notas apresenta diferenças entre os turnos da manhã e da noite.
+
+
+### 5.10 Mediana das notas finais por turno
+
+O gráfico apresenta uma comparação das medianas das notas finais entre os estudantes dos turnos da manhã e da noite.
+
+![Mediana das notas por turno](graficos/mediana_notas_finais_por_turno.png)
+
+**Análise:** Essa comparação permite verificar possíveis diferenças no desempenho central dos estudantes de cada turno, complementando a análise realizada anteriormente com as médias.
