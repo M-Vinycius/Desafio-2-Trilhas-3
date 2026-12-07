@@ -49,3 +49,20 @@ Para orientar a análise dos dados, foram definidas perguntas que buscam compree
 **Importância:** Os simulados são uma ferramenta utilizada para acompanhar a preparação dos estudantes. Comparar as notas dos dois grupos permite investigar se existe uma diferença no desempenho acadêmico entre os participantes e não participantes.
 
 As perguntas foram utilizadas como direcionamento para a análise exploratória, permitindo organizar os gráficos, comparar informações e identificar padrões presentes na base de dados.
+
+
+### 5.1 Distribuição dos alunos por bairro
+
+O primeiro gráfico apresenta a quantidade de estudantes distribuídos pelos diferentes bairros.
+
+![Distribuição de alunos por bairro](graficos/distribuicao_bairros.png)
+
+**Análise:** Observa-se que o bairro Vinhais apresenta a maior concentração de alunos entre as localidades analisadas. Essa informação permite compreender melhor a distribuição geográfica dos estudantes atendidos pelo cursinho.
+
+### 5.2 Distribuição dos alunos por turno
+
+O gráfico seguinte apresenta a quantidade de estudantes matriculados nos turnos da manhã e da noite.
+
+![Distribuição de alunos por turno](graficos/distribuicao_turnos.png)
+
+**Análise:** Os dados mostram que o turno da manhã possui uma quantidade maior de alunos em comparação ao turno da noite. Essa diferença permite identificar como os estudantes estão distribuídos entre os horários de funcionamento do cursinho.
